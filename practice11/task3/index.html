@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Настройка банковской карты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Настройка банковской карты</h1>
+    <div class="card-editor">
+        <div class="controls-panel">
+            <p>
+                <label>
+                    Текст на карте:
+                    <input class="holder-input" type="text" placeholder="Введите имя">
+                </label>
+            </p>
+            <p>
+                <label>
+                    Цвет карты:
+                    <select class="theme-select">
+                        <option value="#d9381e">Красный</option>
+                        <option value="#2b6cb0">Синий</option>
+                        <option value="#2f855a">Зелёный</option>
+                    </select>
+                </label>
+            </p>
+        </div>
+
+        <div class="bank-card">
+            <p class="bank-card__holder">Имя держателя</p>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

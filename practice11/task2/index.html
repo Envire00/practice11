@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Расчёт стоимости доставки</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Расчёт стоимости доставки</h1>
+    <form class="shipping-form" novalidate>
+        <p>
+            Название товара:
+            <input type="text" name="title" required>
+            <span class="error-msg" data-error="title"></span>
+        </p>
+        <p>
+            Вес товара (кг):
+            <input type="number" name="weight" step="any" required>
+            <span class="error-msg" data-error="weight"></span>
+        </p>
+        <p>
+            Расстояние доставки (км):
+            <input type="number" name="distance" step="any" required>
+            <span class="error-msg" data-error="distance"></span>
+        </p>
+        <p>
+            <button type="submit">Добавить товар</button>
+        </p>
+    </form>
+
+    <table class="cargo-table">
+        <thead>
+            <tr>
+                <th>Название товара</th>
+                <th>Вес (кг)</th>
+                <th>Расстояние (км)</th>
+                <th>Стоимость доставки</th>
+            </tr>
+        </thead>
+        <tbody class="cargo-tbody"></tbody>
+    </table>
+
+    <script src="index.js"></script>
+</body>
+</html>

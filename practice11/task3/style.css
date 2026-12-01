@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+.card-editor {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 340px;
+}
+
+.holder-input {
+    padding: 6px 10px;
+    border: 2px solid #999;
+    border-radius: 4px;
+    outline: none;
+    transition: border-color 0.2s, background-color 0.2s;
+}
+
+.holder-input.is-focused {
+    border-color: #1e88e5;
+    background-color: #eef7ff;
+}
+
+.bank-card {
+    width: 320px;
+    height: 180px;
+    padding: 20px;
+    border-radius: 14px;
+    background-color: #d9381e;
+    color: #fff;
+    box-sizing: border-box;
+    display: flex;
+    align-items: flex-end;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.bank-card__holder {
+    margin: 0;
+    font-size: 20px;
+    letter-spacing: 1px;
+    word-break: break-word;
+}
